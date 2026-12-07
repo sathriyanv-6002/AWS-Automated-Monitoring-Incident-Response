@@ -6,7 +6,7 @@ Region: eu-north-1 (Stockholm)
 
 ## 1. Architecture
 
-![Architecture](architecture/AWS Automated Incident Response Architecture.png)
+<img width="1536" height="1024" alt="AWS Automated Incident Response Architecture" src="https://github.com/user-attachments/assets/16442fc3-90ae-4be8-b8d2-f6d4d7951f31" />
 
 Flow: EC2 -> CloudWatch Alarm -> SNS Topic -> Email + Lambda -> EC2 reboot/start + DynamoDB incident log
 
